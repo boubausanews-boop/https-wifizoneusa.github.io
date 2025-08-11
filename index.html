@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>WIFI ZONE USA — Portail Publicité</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>WIFI ZONE USA</h1>
+    <p>Accès Internet — Publicité obligatoire avant connexion</p>
+  </header>
+
+  <main>
+    <section class="ad-slot">
+      <!-- PLACEHOLDER AdSense : remplacez par votre code AdSense réel -->
+      <div class="ad-placeholder">
+        <p><strong>Emplacement publicitaire (AdSense)</strong></p>
+        <p>Collez ici votre code AdSense ou tout autre script publicitaire.</p>
+      </div>
+    </section>
+
+    <section class="countdown">
+      <p>La connexion sera possible dans <span id="secs">15</span> secondes.</p>
+      <button id="connectBtn" disabled>Se connecter maintenant</button>
+    </section>
+
+    <section class="notes">
+      <p>Après la pub, cliquez sur "Se connecter maintenant" pour démarrer le trial gratuit d'1 heure.</p>
+    </section>
+  </main>
+
+  <footer>
+    <small>© WIFI ZONE USA</small>
+  </footer>
+
+<script>
+  // countdown then enable button
+  let t = 15;
+  const secsEl = document.getElementById('secs');
+  const btn = document.getElementById('connectBtn');
+  const timer = setInterval(()=>{
+    t--; secsEl.textContent = t;
+    if(t<=0){ clearInterval(timer); btn.disabled=false; }
+  },1000);
+  btn.addEventListener('click', ()=>{
+    // Redirect to MikroTik Hotspot login endpoint. 'http://login' is a MikroTik captive portal keyword.
+    window.location.href = 'http://login';
+  });
+</script>
+</body>
+</html>

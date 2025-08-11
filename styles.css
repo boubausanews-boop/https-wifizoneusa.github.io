@@ -1,0 +1,9 @@
+*{box-sizing:border-box;font-family:Arial,Helvetica,sans-serif;margin:0;padding:0}
+body{display:flex;min-height:100vh;flex-direction:column;align-items:center;justify-content:flex-start;padding:20px;background:#f7f9fc;color:#111}
+header{margin-bottom:16px;text-align:center}
+.ad-placeholder{width:100%;max-width:720px;min-height:160px;border:2px dashed #bbb;display:flex;flex-direction:column;align-items:center;justify-content:center;background:#fff;padding:12px;border-radius:8px}
+.countdown{margin-top:14px;text-align:center}
+#connectBtn{margin-top:8px;padding:10px 16px;border:none;background:#007bff;color:white;cursor:pointer;border-radius:6px}
+#connectBtn:disabled{opacity:0.6;cursor:not-allowed;background:#9bbbf7}
+.notes{margin-top:12px;max-width:720px;text-align:center;color:#333}
+footer{margin-top:auto;padding:12px;font-size:12px;color:#666}
